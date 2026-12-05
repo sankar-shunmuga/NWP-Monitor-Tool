@@ -5,19 +5,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/library.hee.nhs.uk.ico",
     "slug": "lks",
     "status": "up",
-    "uptime": "97.95%",
+    "uptime": "97.96%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 730,
-    "timeDay": 883,
-    "timeWeek": 702,
-    "timeMonth": 693,
+    "time": 731,
+    "timeDay": 980,
+    "timeWeek": 726,
+    "timeMonth": 686,
     "timeYear": 739,
-    "dailyMinutesDown": {
-      "2025-12-05": 31
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Digital Transformation",
@@ -31,13 +29,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 510,
-    "timeDay": 799,
-    "timeWeek": 540,
+    "timeDay": 652,
+    "timeWeek": 544,
     "timeMonth": 482,
     "timeYear": 511,
-    "dailyMinutesDown": {
-      "2025-12-05": 31
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Dental",
@@ -51,13 +47,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 681,
-    "timeDay": 634,
-    "timeWeek": 639,
-    "timeMonth": 656,
+    "timeDay": 789,
+    "timeWeek": 641,
+    "timeMonth": 665,
     "timeYear": 691,
-    "dailyMinutesDown": {
-      "2025-12-05": 31
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Medical",
@@ -71,13 +65,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 759,
-    "timeDay": 949,
-    "timeWeek": 813,
-    "timeMonth": 763,
-    "timeYear": 783,
-    "dailyMinutesDown": {
-      "2025-12-05": 31
-    }
+    "timeDay": 924,
+    "timeWeek": 816,
+    "timeMonth": 762,
+    "timeYear": 782,
+    "dailyMinutesDown": {}
   },
   {
     "name": "GP Recruitment",
@@ -90,14 +82,12 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 726,
-    "timeDay": 1042,
-    "timeWeek": 740,
-    "timeMonth": 715,
+    "time": 727,
+    "timeDay": 1185,
+    "timeWeek": 846,
+    "timeMonth": 738,
     "timeYear": 750,
-    "dailyMinutesDown": {
-      "2025-12-05": 31
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "GP Recruitment Prod",
@@ -105,19 +95,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/gprecruitment-prod.hee.nhs.uk.ico",
     "slug": "gp-recruitment-prod",
     "status": "up",
-    "uptime": "97.93%",
+    "uptime": "97.94%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 707,
-    "timeDay": 1018,
-    "timeWeek": 862,
-    "timeMonth": 758,
-    "timeYear": 721,
-    "dailyMinutesDown": {
-      "2025-12-05": 31
-    }
+    "time": 708,
+    "timeDay": 1126,
+    "timeWeek": 808,
+    "timeMonth": 765,
+    "timeYear": 722,
+    "dailyMinutesDown": {}
   },
   {
     "name": "KFH Library Services",
@@ -131,13 +119,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 882,
-    "timeDay": 933,
-    "timeWeek": 858,
-    "timeMonth": 824,
+    "timeDay": 885,
+    "timeWeek": 867,
+    "timeMonth": 825,
     "timeYear": 892,
-    "dailyMinutesDown": {
-      "2025-12-05": 31
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Staging",
@@ -145,15 +131,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/staging.hee.nhs.uk.ico",
     "slug": "staging",
     "status": "up",
-    "uptime": "44.62%",
+    "uptime": "44.65%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "51.74%",
-    "time": 461,
-    "timeDay": 374,
-    "timeWeek": 372,
-    "timeMonth": 397,
+    "uptimeYear": "51.94%",
+    "time": 462,
+    "timeDay": 564,
+    "timeWeek": 408,
+    "timeMonth": 410,
     "timeYear": 425,
     "dailyMinutesDown": {
       "2026-05-07": 881,
@@ -309,7 +295,6 @@
       "2025-12-08": 1440,
       "2025-12-07": 1440,
       "2025-12-06": 1440,
-      "2025-12-05": 1440,
       "2026-06-11": 1091,
       "2026-06-10": 1440,
       "2026-06-09": 1440,
@@ -347,14 +332,12 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 471,
-    "timeDay": 366,
-    "timeWeek": 361,
-    "timeMonth": 408,
+    "time": 472,
+    "timeDay": 530,
+    "timeWeek": 392,
+    "timeMonth": 418,
     "timeYear": 493,
-    "dailyMinutesDown": {
-      "2025-12-05": 31
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Feedback",
@@ -368,13 +351,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 407,
-    "timeDay": 412,
-    "timeWeek": 378,
-    "timeMonth": 385,
+    "timeDay": 415,
+    "timeWeek": 372,
+    "timeMonth": 384,
     "timeYear": 412,
-    "dailyMinutesDown": {
-      "2025-12-05": 31
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Workforce Education",
@@ -388,12 +369,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 433,
-    "timeDay": 504,
-    "timeWeek": 487,
+    "timeDay": 537,
+    "timeWeek": 492,
     "timeMonth": 423,
     "timeYear": 440,
-    "dailyMinutesDown": {
-      "2025-12-05": 31
-    }
+    "dailyMinutesDown": {}
   }
 ]
